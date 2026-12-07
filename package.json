@@ -1,0 +1,50 @@
+{
+  "name": "@rarogcmex/pi-wandb-inference",
+  "version": "0.1.0",
+  "description": "Weights & Biases (CoreWeave Forge) Serverless Inference provider for pi — OpenAI Responses & Chat Completions routing, 24 curated models with official pricing, thinking control, and live /v1/models discovery.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RarogCmex/pi-wandb-inference.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RarogCmex/pi-wandb-inference/issues"
+  },
+  "homepage": "https://github.com/RarogCmex/pi-wandb-inference#readme",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "pi-coding-agent",
+    "wandb",
+    "coreweave",
+    "inference"
+  ],
+  "scripts": {
+    "test": "node --test --import ./test/no-network.ts 'test/*.test.ts'",
+    "typecheck": "tsc -p tsconfig.json",
+    "check": "npm run typecheck && npm test",
+    "live": "node live/check.ts",
+    "link-pi": "node scripts/link-pi.mjs"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

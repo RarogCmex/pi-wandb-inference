@@ -1,0 +1,24 @@
+// Typecheck mirrors pi's extension loader aliases (`@earendil-works/pi-ai` -> compat.d.ts).
+// The pi packages are linked from the global pi install, not committed:
+//   node scripts/link-pi.mjs        (PI_ROOT=… for a specific install)
+// See scripts/link-pi.mjs for the probe order.
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+    "paths": {
+      "@earendil-works/pi-ai": ["./node_modules/@earendil-works/pi-ai/dist/compat.d.ts"],
+      "@earendil-works/pi-ai/*": [
+        "./node_modules/@earendil-works/pi-ai/dist/*.d.ts",
+        "./node_modules/@earendil-works/pi-ai/dist/*"
+      ]
+    }
+  },
+  "include": ["*.ts", "test/*.ts", "live/*.ts"]
+}
