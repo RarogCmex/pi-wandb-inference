@@ -1,6 +1,6 @@
 {
   "name": "@rarogcmex/pi-wandb-inference",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Weights & Biases (CoreWeave Forge) Serverless Inference provider for pi — OpenAI Responses & Chat Completions routing, 24 curated models with official pricing, thinking control, and live /v1/models discovery.",
   "type": "module",
   "license": "MIT",
